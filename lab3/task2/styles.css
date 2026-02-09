@@ -1,0 +1,9 @@
+.done { 
+    text-decoration: line-through; 
+    color: gray; 
+}
+li { 
+    margin: 5px 0; 
+    display: flex; 
+    gap: 10px; 
+}
